@@ -1,0 +1,19 @@
+-------------------------------------------------------------------------------
+Test set: ShiftCipherTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 0.077 s <<< FAILURE! -- in ShiftCipherTest
+ShiftCipherTest.testUppercaseSoftware -- Time elapsed: 0.033 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <ZVMADHYL> but was: <VRIWZDUH>
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1199)
+	at ShiftCipherTest.testUppercaseSoftware(ShiftCipherTest.java:12)
+
+ShiftCipherTest.testPositiveWrapAround -- Time elapsed: 0.003 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <ABC123> but was: <invalid>
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1199)
+	at ShiftCipherTest.testPositiveWrapAround(ShiftCipherTest.java:23)
+
+ShiftCipherTest.testLowercaseSoftware -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <zvmadhyl> but was: <invalid>
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1199)
+	at ShiftCipherTest.testLowercaseSoftware(ShiftCipherTest.java:18)
+
